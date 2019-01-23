@@ -2,7 +2,7 @@ Branch name convention
 
 '-' is used for several words after one of the predefined names 
 
-###Predefined
+### Predefined
 frontend/
 backend/
 full-stack/
