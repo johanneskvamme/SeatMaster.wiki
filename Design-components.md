@@ -9,4 +9,4 @@ Nav Design uses Less (CSS) files which doesn't work out of the box with React's 
 3. Copy the text under 'Installering' and install it in the fronted/ directory.
 4. Go to the ```index.less``` file in ```frontend/src`` directory. 
 5. Add the line ```@import "~nav-frontend-etiketter-style"```
-6. Then import the component from 'nav-frontend-etiketter'.
+6. Then import the component from ```'nav-frontend-etiketter'```.
