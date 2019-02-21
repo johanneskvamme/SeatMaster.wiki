@@ -6,7 +6,7 @@ This includes unit tests and integration tests.
 Integration tests are located in the integration-tests folder.  
 Integration tests are class based with the pre-shipped `Unittest` to keep testing database alive between tests.  
   
-Unit tests are located in the __tests__ folder in subfolders after what they are.  
+Unit tests are located in the \_\_tests\_\_ folder in subfolders after what they are.  
 Unit tests are function based and uses `pytest` fixtures to have a minimal app test-client or db access.   
 
 ### Running tests
@@ -29,7 +29,7 @@ Frontend is tested with `jest` and `cypress`.
 ### Structure  
 End-to-end tests are located in the cypress folder.  
   
-Unit tests are located inside the __tests__ folder.
+Unit tests are located inside the \_\_tests\_\_ folder.
   
 ### Running tests  
 Install requirements:  
