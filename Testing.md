@@ -2,6 +2,13 @@
 Backend is tested with `pytest`
 This includes unit tests and integration tests.
 
+### Structure  
+Integration tests are located in the integration-tests folder.  
+Integration tests are class based with the pre-shipped `Unittest` to keep testing database alive between tests.  
+  
+Unit tests are located in the __tests__ folder in subfolders after what they are.  
+Unit tests are function based and uses `pytest` fixtures to have a minimal app test-client or db access.   
+
 ### Running tests
 Install requirements:  
 `pip install -r requirements.txt`  
@@ -18,6 +25,11 @@ in the backend folder.
 
 # Frontend  
 Frontend is tested with `jest` and `cypress`.  
+  
+### Structure  
+End-to-end tests are located in the cypress folder.  
+  
+Unit tests are located inside the __tests__ folder.
   
 ### Running tests  
 Install requirements:  
