@@ -19,7 +19,7 @@ in the backend folder.
 # Frontend  
 Frontend is tested with `jest` and `cypress`.  
   
-## Running tests  
+### Running tests  
 Install requirements:  
 `npm install`  
   
