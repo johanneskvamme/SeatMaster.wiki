@@ -16,4 +16,18 @@ in the backend folder.
   
 
 
-# Frontend
+# Frontend  
+Frontend is tested with `jest` and `cypress`.  
+  
+## Running tests  
+Install requirements:  
+`npm install`  
+  
+To run unit tests, execute  
+`npm run test`  
+  
+To run end-to-end tests, execute  
+`npm run e2e`  
+  
+To run unit tests and see coverage report, execute  
+`npm run test -- --coverage`  
